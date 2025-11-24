@@ -1,0 +1,33 @@
+===== CSV SUMMARY =====
+File: demo.csv
+Rows: 4
+Columns: 4
+
+===== COLUMN TYPES =====
+name       object
+age       float64
+city       object
+salary    float64
+dtype: object
+
+===== MISSING VALUES =====
+name      0
+age       1
+city      0
+salary    1
+dtype: int64
+
+===== BASIC STATISTICS =====
+         name        age  city        salary
+count       4   3.000000     4      3.000000
+unique      4        NaN     4           NaN
+top     Anika        NaN  Pune           NaN
+freq        1        NaN     1           NaN
+mean      NaN  27.666667   NaN  51666.666667
+std       NaN   2.516611   NaN   7637.626158
+min       NaN  25.000000   NaN  45000.000000
+25%       NaN  26.500000   NaN  47500.000000
+50%       NaN  28.000000   NaN  50000.000000
+75%       NaN  29.000000   NaN  55000.000000
+max       NaN  30.000000   NaN  60000.000000
+
